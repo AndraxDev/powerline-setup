@@ -38,4 +38,3 @@ class Color(DefaultColor):
 
     VIRTUAL_ENV_BG = 35
     VIRTUAL_ENV_FG = 00
-
